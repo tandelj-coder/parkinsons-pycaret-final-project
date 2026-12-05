@@ -19,7 +19,7 @@ Predict `total_UPDRS` from all attributes of the UCI Parkinsons Telemonitoring d
 | `Parkinsons_PyCaret.ipynb` | The deliverable. Full notebook with all steps and outputs. |
 | `Parkinsons_PyCaret.pdf` | Same notebook printed to PDF. |
 | `Parkinsons_PyCaret.html` | Same notebook as a web page. |
-| `parkinsons_final_model.pkl` | Final model saved with `save_model` (load with `load_model('parkinsons_final_model')`). |
+| `parkinsons_final_model.pkl` | Not stored in this repo (41 MB, over GitHub's upload limit). Running the notebook creates it with `save_model`; load it with `load_model('parkinsons_final_model')`. |
 | `parkinsons_updrs.data` / `.names` | Dataset and its description. |
 
 ## Steps in the notebook
